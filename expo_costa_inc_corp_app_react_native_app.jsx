@@ -232,8 +232,8 @@ function OfficeScreen(){
 function TeamScreen(){
   const team = [
     { name: 'David Villegas Mendieta', role:'CEO' },
-    { name: 'Sergio Parra', role:'Gestor digital' },
-    { name: 'Ronulfo Padilla', role:'Socio' },
+    { name: 'Sergio Parra', role:'Vocero' },
+    { name: 'Fernando Alvarez Sanchez', role:'Vicepresidente' },
   ];
 
   return (
